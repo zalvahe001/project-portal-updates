@@ -1,0 +1,6 @@
+{
+  "latest_version": "1.1.0",
+  "download_url": "https://github.com/YOUR_USER/YOUR_REPO/releases/download/v1.1.0/SchoolPortal-1.1.0-win.zip",
+  "sha256": "PASTE_64_CHAR_SHA256_HASH_HERE",
+  "release_notes": "Added QR code link modal and version checker."
+}
